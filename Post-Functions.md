@@ -5,6 +5,8 @@
 public function activity() {}
 public function post($arg) {}
 public function comment($arg) {}
+public function like($arg) {}
+public function unlike($arg) {}
 ```
 
 ### Usage
@@ -56,3 +58,9 @@ array(
 **Response**:
 
 ![comment() response](https://i.imgur.com/5iPceBC.png)
+
+## like() & unlike()
+
+This function likes and unlikes posts. The argument given is the post id.
+
+![like() & unlike() response](https://i.imgur.com/Ps1kFBR.png)
