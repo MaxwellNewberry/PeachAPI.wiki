@@ -10,6 +10,8 @@
  public function public_settings($arg) {}
  public function change_display($name) {}
  public function change_bio($arg) {}
+ public function favorite($username) {}
+ public function unfavorite($username) {}
  ```
  #### Usage
 | Function  | Usage |
@@ -22,6 +24,8 @@
 | public_settings($arg) | $api->stream->public_settings(boolean) |
 | change_display($name) | $api->stream->change_display(string) |
 | change_bio($arg) | $api->stream->change_bio(string) |
+| favorite($username) | $api->stream->favorite(string) |
+| unfavorite($username) | $api->stream->unfavorite(string) |
 
 ## user()
 
@@ -82,3 +86,9 @@ This function changes the user's display name.
 This function changes the user's bio.
 
 ![change_bio() response](https://i.imgur.com/Kuoyb59.png)
+
+## favorite() & unfavorite()
+
+This function either favorites or unfavorites a user from the logged in user's favorites.
+
+![favorite()/unfavorite() response](https://i.imgur.com/Kuoyb59.png)
